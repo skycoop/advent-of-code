@@ -27,5 +27,6 @@ func main() {
 		ids = append(ids, id)
 	}
 
-	fmt.Printf("Solution: %d", day1.GetSolution(ids))
+	fmt.Printf("Solution #1: %d\n", day1.GetSolution1(ids))
+	fmt.Printf("Solution #2: %d\n", day1.GetSolution2(ids))
 }
