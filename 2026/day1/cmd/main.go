@@ -15,6 +15,7 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
+	defer f.Close()
 
 	ids := make([]int, 0)
 	scanner := bufio.NewScanner(f)
